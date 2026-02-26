@@ -1,4 +1,4 @@
-/* var */
+/* var css */
 @import url(../fonts/Inter-VariableFont_slnt\,wght.ttf);
 
 :root {
@@ -38,7 +38,7 @@
   color: var(--Grey-900);
   transition: 500ms ease-in-out;
 }
-/* var styles */
+/* var css */
 
 body {
   margin: 0;
@@ -92,6 +92,8 @@ body {
   padding: 1.5rem;
 }
 
+
+/* small screen/portrait Media Query */
 @media (min-width: 375px) {
   .body {
     width: 100%;
@@ -104,3 +106,4 @@ body {
     padding: 0.3rem;
   }
 }
+/* small screen/portrait Media Query */
